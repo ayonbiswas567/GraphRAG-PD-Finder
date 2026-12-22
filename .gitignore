@@ -1,0 +1,44 @@
+# Project documents and local datasets
+/data/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+secrets/
+cookies/
+*.pem
+*.key
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+
+# Local databases and indexes
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+qdrant_storage/
+graph_storage/
+
+# Application logs
+logs/
+*.log
+
+# Testing and development
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Frontend generated files
+node_modules/
+.next/
+
+# Operating system files
+.DS_Store
+Thumbs.db
