@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+
+[project]
+name = "graphrag-pd-finder"
+version = "0.1.0"
+description = "Graph-based retrieval platform for engineering documents and SCPI commands."
+
+requires-python = ">=3.12,<3.13"
+
+dependencies = [
+    "fastapi>=0.115.0,<1.0.0",
+    "uvicorn>=0.34.0,<1.0.0",
+    "pydantic>=2.10.0,<3.0.0",
+]
+
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["graphrag_pd", "graphrag_pd.*"]
+namespaces = false
